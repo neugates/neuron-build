@@ -76,6 +76,7 @@ cp $neuron_modules_dir/config/tags/focas_cnc.json \
     $neuron_modules_dir/config/tags/mitsubishi_cnc.json \
     $neuron_modules_dir/config/tags/brother_cnc.json \
     $neuron_modules_dir/config/tags/mazak_cnc.json \
+    $neuron_modules_dir/config/tags/gsk_cnc.json \
     $package_dir/plugins/tags/
 
 cp .gitkeep $package_dir/logs/
@@ -202,8 +203,9 @@ case $cnc in
             $neuron_modules_dir/build/plugins/libplugin-knd.so \
             $neuron_modules_dir/build/plugins/libplugin-brother.so \
             $neuron_modules_dir/build/plugins/libplugin-mazak-udp.so \
+            $neuron_modules_dir/build/plugins/libplugin-gsk-comm.so \
             $package_dir/plugins/;
-        python3 update_default_plugins.py $package_dir/config/default_plugins.json "libplugin-focas.so,libplugin-heidenhain_cnc.so,libplugin-knd.so,libplugin-brother.so,libplugin-mazak-udp.so";;
+        python3 update_default_plugins.py $package_dir/config/default_plugins.json "libplugin-focas.so,libplugin-heidenhain_cnc.so,libplugin-knd.so,libplugin-brother.so,libplugin-mazak-udp.so,libplugin-gsk-comm.so";;
     (false)
         echo "no cnc";;
 esac 
