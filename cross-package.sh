@@ -170,6 +170,8 @@ cp $neuron_modules_dir/build/plugins/libplugin-websocket.so \
         $neuron_modules_dir/build/plugins/libplugin-EtherNet-IP-1400.so \
         $neuron_modules_dir/build/plugins/libplugin-EtherNet-IP-5500.so \
         $neuron_modules_dir/build/plugins/libplugin-EtherNet-IP-SLC505.so \
+        $neuron_modules_dir/build/plugins/libplugin-csp-slc505.so \
+        $neuron_modules_dir/build/plugins/libplugin-csp-plc5.so \
         $neuron_modules_dir/build/plugins/libplugin-srtp.so \
         $neuron_modules_dir/build/plugins/libplugin-mtconnect.so \
         $neuron_modules_dir/build/plugins/libplugin-codesys3.so \
